@@ -1,0 +1,2 @@
+# Inkubator-Penetas-Telur-Ayam-Berbasis-Arduino-dan-GUI-MATLAB
+Sistem pengendalian dan monitoring suhu pada proses penetasan telur ayam yang menggunakan mikrokontroler Arduino sebagai pusat kendali. Sistem ini memanfaatkan sensor suhu DS18B20 untuk membaca kondisi suhu di dalam inkubator secara real-time. Data suhu kemudian dikirimkan ke GUI MATLAB sebagai antarmuka monitoring dan pengaturan sistem
